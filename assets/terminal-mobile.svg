@@ -103,7 +103,7 @@ text{font-size:15px}
 <rect class="b" x="357.83" y="291.51" width="4.79" height="24.49" rx="1" fill="#3fb950" style="animation-delay:5.54s"/>
 <rect class="b" x="364.62" y="289.48" width="4.79" height="26.52" rx="1" fill="#3fb950" style="animation-delay:5.55s"/>
 <rect class="b" x="371.42" y="286.07" width="4.79" height="29.93" rx="1" fill="#56d364" style="animation-delay:5.56s"/>
-<rect class="b" x="378.21" y="311.29" width="4.79" height="4.71" rx="1" fill="#196c2e" opacity=".55" style="animation-delay:5.57s"/>
+<rect class="b" x="378.21" y="310.91" width="4.79" height="5.09" rx="1" fill="#196c2e" opacity=".55" style="animation-delay:5.57s"/>
 <text x="24" y="339" textLength="45" fill="#e3b341" font-weight="700" class="o" style="animation-delay:5.35s">3,667</text>
 <text x="78" y="339" textLength="117" fill="#8b949e" class="o" style="animation-delay:5.35s">contributions</text>
 <text x="24" y="363" textLength="90" fill="#3fb950" class="o" style="animation-delay:6.05s">mphpmaster</text>
