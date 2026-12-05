@@ -97,12 +97,12 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 **Helpers**
 
 - [laravel-helpers](https://github.com/mPhpMaster/laravel-helpers): Laravel Helpers, By hlaCk
-- [laravel-app-helpers](https://github.com/mPhpMaster/laravel-app-helpers): Laravel Helpers: App · 458 installs
+- [laravel-app-helpers](https://github.com/mPhpMaster/laravel-app-helpers): Laravel Helpers: App · 461 installs
 - [laravel-dev-helpers](https://github.com/mPhpMaster/laravel-dev-helpers): Laravel helpers for quick development
-- [laravel-helpers2](https://github.com/mPhpMaster/laravel-helpers2): Laravel Helpers2 · 478 installs
+- [laravel-helpers2](https://github.com/mPhpMaster/laravel-helpers2): Laravel Helpers2 · 481 installs
 - [laravel-class-access-wrapper](https://github.com/mPhpMaster/laravel-class-access-wrapper): Laravel class access wrapper
 - [laravel-class-to-function](https://github.com/mPhpMaster/laravel-class-to-function): Laravel Helpers: Class To Function
-- [laravel-guesser-helpers](https://github.com/mPhpMaster/laravel-guesser-helpers): Laravel Guesser Helpers · 213 installs
+- [laravel-guesser-helpers](https://github.com/mPhpMaster/laravel-guesser-helpers): Laravel Guesser Helpers · 214 installs
 - [laravel-helper-loader](https://github.com/mPhpMaster/laravel-helper-loader): Laravel helpers files loader
 - [laravel-start](https://github.com/mPhpMaster/laravel-start): Laravel Helpers: Laravel Start
 - [php-tools](https://github.com/mPhpMaster/php-tools): Laravel helper library with global functions, traits and artisan setup commands
