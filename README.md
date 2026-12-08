@@ -92,7 +92,7 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 - [laravel-nova-injector](https://github.com/mPhpMaster/laravel-nova-injector): Laravel nova card to inject view or text into nova resource
 - [laravel-nova-next-input-focus](https://github.com/mPhpMaster/laravel-nova-next-input-focus): Laravel Nova Next Input Auto Focus
 - [nova-info-card](https://github.com/mPhpMaster/nova-info-card): Laravel Nova Resource Information Card
-- [laravel-nova-sanadwa-whatsapp](https://github.com/mPhpMaster/laravel-nova-sanadwa-whatsapp): WhatsApp for Laravel & Nova via SanadWA: notification channel with template fallback, signed webhooks, message log, conversations, contacts and a diagnostics page
+- [laravel-nova-sanadwa-whatsapp](https://github.com/mPhpMaster/laravel-nova-sanadwa-whatsapp): WhatsApp for Laravel & Nova via SanadWA: notification channel with template fallback, signed webhooks, message log, conversations, contacts and a diagnostics page · 117 installs
 
 **Helpers**
 
