@@ -97,9 +97,9 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 **Helpers**
 
 - [laravel-helpers](https://github.com/mPhpMaster/laravel-helpers): Laravel Helpers, By hlaCk
-- [laravel-app-helpers](https://github.com/mPhpMaster/laravel-app-helpers): Laravel Helpers: App · 466 installs
+- [laravel-app-helpers](https://github.com/mPhpMaster/laravel-app-helpers): Laravel Helpers: App · 467 installs
 - [laravel-dev-helpers](https://github.com/mPhpMaster/laravel-dev-helpers): Laravel helpers for quick development
-- [laravel-helpers2](https://github.com/mPhpMaster/laravel-helpers2): Laravel Helpers2 · 486 installs
+- [laravel-helpers2](https://github.com/mPhpMaster/laravel-helpers2): Laravel Helpers2 · 487 installs
 - [laravel-class-access-wrapper](https://github.com/mPhpMaster/laravel-class-access-wrapper): Laravel class access wrapper
 - [laravel-class-to-function](https://github.com/mPhpMaster/laravel-class-to-function): Laravel Helpers: Class To Function
 - [laravel-guesser-helpers](https://github.com/mPhpMaster/laravel-guesser-helpers): Laravel Guesser Helpers · 214 installs
@@ -114,6 +114,7 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 - [laravel-form-submit-shortcut](https://github.com/mPhpMaster/laravel-form-submit-shortcut): Laravel form submit shortcut package
 - [laravel-scroll-to-top](https://github.com/mPhpMaster/laravel-scroll-to-top): Laravel Scroll page to top package · 207 installs
 - [tdes](https://github.com/mPhpMaster/tdes): Php TDES Cipher using openssl
+- [laravel-ai-panel-studio-releases](https://github.com/mPhpMaster/laravel-ai-panel-studio-releases): Installers and auto-update feed for AI Panel Studio desktop
 - [laravel-sanadwa-whatsapp-sdk](https://github.com/mPhpMaster/laravel-sanadwa-whatsapp-sdk): PHP 8.1+ SDK with optional Laravel integration for the SANAD WhatsApp Public API
 - [style-attribute](https://github.com/mPhpMaster/style-attribute): Laravel HTML style attribute builder
 <!-- laravel:end -->
