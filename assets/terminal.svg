@@ -100,7 +100,7 @@ text{font-size:15px}
 <rect class="b" x="466" y="214" width="7" height="30" rx="1" fill="#56d364" style="animation-delay:5.54s"/>
 <rect class="b" x="475" y="215.78" width="7" height="28.22" rx="1" fill="#56d364" style="animation-delay:5.55s"/>
 <rect class="b" x="484" y="216.58" width="7" height="27.42" rx="1" fill="#56d364" style="animation-delay:5.56s"/>
-<rect class="b" x="493" y="216.31" width="7" height="27.69" rx="1" fill="#56d364" opacity=".55" style="animation-delay:5.57s"/>
+<rect class="b" x="493" y="216.31" width="7" height="27.69" rx="1" fill="#56d364" style="animation-delay:5.57s"/>
 <text x="519" y="219" textLength="45" fill="#e3b341" font-weight="700" class="o" style="animation-delay:5.35s">4,273</text>
 <text x="519" y="243" textLength="117" fill="#8b949e" class="o" style="animation-delay:5.35s">contributions</text>
 <text x="24" y="267" textLength="153" fill="#3fb950" class="o" style="animation-delay:6.05s">mphpmaster@github</text>
