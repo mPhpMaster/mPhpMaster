@@ -28,7 +28,7 @@
 
 Also in that folder:
 
-- **Tools:** [SteganographyPy](https://github.com/mPhpMaster/SteganographyPy) hides encrypted archives inside media files
+- **Tools:** [AIAgentDesk](https://github.com/mPhpMaster/ai-agent-desk-py) is a Windows chat app for Claude, DeepSeek, Gemini and local models, with voice calls in Arabic and English · [SteganographyPy](https://github.com/mPhpMaster/SteganographyPy) hides encrypted archives inside media files
 - **Games:** [LetterUp](https://github.com/mPhpMaster/letterup), a Discord word game · [MTO](https://github.com/mPhpMaster/mto-game), an Arabic strategy card game · [Maqlab](https://github.com/mPhpMaster/maqlab), a party game played from phones
 - **Web:** [What2Watch](https://github.com/mPhpMaster/what-to-watch) picks something to watch on Shahid or Netflix · [parrot.js](https://github.com/mPhpMaster/parrot.js) puts a pixel-art cockatiel on your cursor
 
