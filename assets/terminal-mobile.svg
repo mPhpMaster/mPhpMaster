@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="408" height="462" viewBox="0 0 408 462" role="img" aria-label="Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,286 contributions in the last 53 weeks.">
-<title>Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,286 contributions in the last 53 weeks.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="462" viewBox="0 0 408 462" role="img" aria-label="Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,448 contributions in the last 53 weeks.">
+<title>Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,448 contributions in the last 53 weeks.</title>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
 text{font-size:15px}
@@ -54,7 +54,7 @@ text{font-size:15px}
 <rect class="b" x="25" y="308.3" width="4.79" height="7.7" rx="1" fill="#196c2e" style="animation-delay:5.05s"/>
 <rect class="b" x="31.79" y="310.56" width="4.79" height="5.44" rx="1" fill="#196c2e" style="animation-delay:5.06s"/>
 <rect class="b" x="38.58" y="313" width="4.79" height="3" rx="1" fill="#196c2e" style="animation-delay:5.07s"/>
-<rect class="b" x="45.38" y="305.64" width="4.79" height="10.36" rx="1" fill="#2ea043" style="animation-delay:5.08s"/>
+<rect class="b" x="45.38" y="306.19" width="4.79" height="9.81" rx="1" fill="#2ea043" style="animation-delay:5.08s"/>
 <rect class="b" x="52.17" y="300.97" width="4.79" height="15.03" rx="1" fill="#2ea043" style="animation-delay:5.09s"/>
 <rect class="b" x="58.96" y="311.7" width="4.79" height="4.3" rx="1" fill="#196c2e" style="animation-delay:5.1s"/>
 <rect class="b" x="65.75" y="305.64" width="4.79" height="10.36" rx="1" fill="#2ea043" style="animation-delay:5.11s"/>
@@ -102,9 +102,9 @@ text{font-size:15px}
 <rect class="b" x="351.04" y="286" width="4.79" height="30" rx="1" fill="#56d364" style="animation-delay:5.53s"/>
 <rect class="b" x="357.83" y="287.78" width="4.79" height="28.22" rx="1" fill="#56d364" style="animation-delay:5.54s"/>
 <rect class="b" x="364.62" y="288.58" width="4.79" height="27.42" rx="1" fill="#56d364" style="animation-delay:5.55s"/>
-<rect class="b" x="371.42" y="288.31" width="4.79" height="27.69" rx="1" fill="#56d364" style="animation-delay:5.56s"/>
-<rect class="b" x="378.21" y="309.06" width="4.79" height="6.94" rx="1" fill="#196c2e" opacity=".55" style="animation-delay:5.57s"/>
-<text x="24" y="339" textLength="45" fill="#e3b341" font-weight="700" class="o" style="animation-delay:5.35s">4,286</text>
+<rect class="b" x="371.42" y="287.52" width="4.79" height="28.48" rx="1" fill="#56d364" style="animation-delay:5.56s"/>
+<rect class="b" x="378.21" y="291.21" width="4.79" height="24.79" rx="1" fill="#3fb950" opacity=".55" style="animation-delay:5.57s"/>
+<text x="24" y="339" textLength="45" fill="#e3b341" font-weight="700" class="o" style="animation-delay:5.35s">4,448</text>
 <text x="78" y="339" textLength="117" fill="#8b949e" class="o" style="animation-delay:5.35s">contributions</text>
 <text x="24" y="363" textLength="90" fill="#3fb950" class="o" style="animation-delay:6.05s">mphpmaster</text>
 <text x="114" y="363" textLength="9" fill="#e6edf3" class="o" style="animation-delay:6.05s">:</text>
@@ -114,13 +114,13 @@ text{font-size:15px}
 <rect class="m" x="150" y="346" width="63" height="24" fill="#010409" style="--w:63px;animation-delay:6.35s;animation-duration:0.39s;animation-timing-function:steps(7,end)"/>
 <rect class="k" x="150" y="349" width="9" height="18" fill="#c9d1d9" style="--w:63px;animation-delay:6.35s;animation-duration:0.39s;animation-timing-function:steps(7,end)"/>
 <text x="24" y="387" textLength="45" fill="#8b949e" class="o" style="animation-delay:6.98s">repos</text>
-<text x="78" y="387" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">85</text>
+<text x="78" y="387" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">88</text>
 <text x="123" y="387" textLength="72" fill="#8b949e" class="o" style="animation-delay:6.98s">packages</text>
 <text x="204" y="387" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">35</text>
 <text x="24" y="411" textLength="72" fill="#8b949e" class="o" style="animation-delay:6.98s">installs</text>
 <text x="105" y="411" textLength="36" fill="#e3b341" class="o" style="animation-delay:6.98s">4.7k</text>
 <text x="168" y="411" textLength="45" fill="#8b949e" class="o" style="animation-delay:6.98s">stars</text>
-<text x="222" y="411" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">93</text>
+<text x="222" y="411" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">94</text>
 <text x="24" y="435" textLength="90" fill="#3fb950" class="o" style="animation-delay:7.33s">mphpmaster</text>
 <text x="114" y="435" textLength="9" fill="#e6edf3" class="o" style="animation-delay:7.33s">:</text>
 <text x="123" y="435" textLength="9" fill="#58a6ff" class="o" style="animation-delay:7.33s">~</text>
