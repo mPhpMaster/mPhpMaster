@@ -11,7 +11,7 @@
 <a href="https://github.com/mPhpMaster/echo-sub"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/echo-sub.svg" width="272" alt="EchoSub: Live translated captions for anything your PC plays"></a>
 <a href="https://github.com/mPhpMaster/echo-sub-lens"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/echo-sub-lens.svg" width="272" alt="EchoSub Lens: Translates the text on your screen, in place"></a>
 <a href="https://github.com/mPhpMaster/rag-ai-training"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/rag-ai-training.svg" width="272" alt="rag-ai-training: RAG knowledge base and chatbot in Laravel, with pgvector search"></a>
-<a href="https://github.com/mPhpMaster/laravel-zatca"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/laravel-zatca.svg" width="272" alt="laravel-zatca: Saudi e-invoicing (ZATCA) QR codes for Laravel. 2.5k installs"></a>
+<a href="https://github.com/mPhpMaster/laravel-zatca"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/laravel-zatca.svg" width="272" alt="laravel-zatca: Saudi e-invoicing (ZATCA) QR codes for Laravel. 2.6k installs"></a>
 <a href="https://github.com/mPhpMaster/pixel-pets"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/pixel-pets.svg" width="272" alt="pixel-pets: Pixel-art pets that follow your cursor. No images, CSP-safe"></a>
 <a href="https://github.com/mPhpMaster/laravel-nova-sanadwa-whatsapp"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/laravel-nova-sanadwa-whatsapp.svg" width="272" alt="Nova SanadWA WhatsApp: WhatsApp for Laravel and Nova: channel, webhooks, message log"></a>
 <a href="https://github.com/mPhpMaster/guess-the-language"><img src="https://raw.githubusercontent.com/mPhpMaster/mPhpMaster/main/assets/cards/guess-the-language.svg" width="272" alt="Guess the Language: A quiz game on Windows, the web and Discord, with 12 modes"></a>
@@ -109,7 +109,7 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 
 **More packages**
 
-- [laravel-zatca](https://github.com/mPhpMaster/laravel-zatca): Laravel helper to generate the QRcode for ZATCA E-Invoicing system · 2.5k installs
+- [laravel-zatca](https://github.com/mPhpMaster/laravel-zatca): Laravel helper to generate the QRcode for ZATCA E-Invoicing system · 2.6k installs
 - [laravel-blade-widgets-directive](https://github.com/mPhpMaster/laravel-blade-widgets-directive): laravel blade widgets directive
 - [laravel-form-submit-shortcut](https://github.com/mPhpMaster/laravel-form-submit-shortcut): Laravel form submit shortcut package
 - [laravel-scroll-to-top](https://github.com/mPhpMaster/laravel-scroll-to-top): Laravel Scroll page to top package · 207 installs
