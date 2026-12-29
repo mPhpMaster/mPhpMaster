@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="342" viewBox="0 0 660 342" role="img" aria-label="Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,433 contributions in the last 53 weeks.">
-<title>Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,433 contributions in the last 53 weeks.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="342" viewBox="0 0 660 342" role="img" aria-label="Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,473 contributions in the last 53 weeks.">
+<title>Terminal session. whoami: Mohammad Al-Safadi, software developer, Saudi Arabia. 4,473 contributions in the last 53 weeks.</title>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
 text{font-size:15px}
@@ -50,7 +50,7 @@ text{font-size:15px}
 <rect class="k" x="213" y="181" width="9" height="18" fill="#c9d1d9" style="--w:189px;animation-delay:3.64s;animation-duration:1.16s;animation-timing-function:steps(21,end)"/>
 <rect class="b" x="25" y="238.56" width="7" height="5.44" rx="1" fill="#196c2e" style="animation-delay:5.05s"/>
 <rect class="b" x="34" y="241" width="7" height="3" rx="1" fill="#196c2e" style="animation-delay:5.06s"/>
-<rect class="b" x="43" y="234.19" width="7" height="9.81" rx="1" fill="#2ea043" style="animation-delay:5.07s"/>
+<rect class="b" x="43" y="234.77" width="7" height="9.23" rx="1" fill="#2ea043" style="animation-delay:5.07s"/>
 <rect class="b" x="52" y="228.97" width="7" height="15.03" rx="1" fill="#2ea043" style="animation-delay:5.08s"/>
 <rect class="b" x="61" y="239.7" width="7" height="4.3" rx="1" fill="#196c2e" style="animation-delay:5.09s"/>
 <rect class="b" x="70" y="233.64" width="7" height="10.36" rx="1" fill="#2ea043" style="animation-delay:5.1s"/>
@@ -100,8 +100,8 @@ text{font-size:15px}
 <rect class="b" x="466" y="216.58" width="7" height="27.42" rx="1" fill="#56d364" style="animation-delay:5.54s"/>
 <rect class="b" x="475" y="215.52" width="7" height="28.48" rx="1" fill="#56d364" style="animation-delay:5.55s"/>
 <rect class="b" x="484" y="219.13" width="7" height="24.87" rx="1" fill="#3fb950" style="animation-delay:5.56s"/>
-<rect class="b" x="493" y="242" width="7" height="2" rx="1" fill="#21262d" opacity=".55" style="animation-delay:5.57s"/>
-<text x="519" y="219" textLength="45" fill="#e3b341" font-weight="700" class="o" style="animation-delay:5.35s">4,433</text>
+<rect class="b" x="493" y="231.38" width="7" height="12.62" rx="1" fill="#2ea043" opacity=".55" style="animation-delay:5.57s"/>
+<text x="519" y="219" textLength="45" fill="#e3b341" font-weight="700" class="o" style="animation-delay:5.35s">4,473</text>
 <text x="519" y="243" textLength="117" fill="#8b949e" class="o" style="animation-delay:5.35s">contributions</text>
 <text x="24" y="267" textLength="153" fill="#3fb950" class="o" style="animation-delay:6.05s">mphpmaster@github</text>
 <text x="177" y="267" textLength="9" fill="#e6edf3" class="o" style="animation-delay:6.05s">:</text>
@@ -111,7 +111,7 @@ text{font-size:15px}
 <rect class="m" x="213" y="250" width="63" height="24" fill="#010409" style="--w:63px;animation-delay:6.35s;animation-duration:0.39s;animation-timing-function:steps(7,end)"/>
 <rect class="k" x="213" y="253" width="9" height="18" fill="#c9d1d9" style="--w:63px;animation-delay:6.35s;animation-duration:0.39s;animation-timing-function:steps(7,end)"/>
 <text x="24" y="291" textLength="45" fill="#8b949e" class="o" style="animation-delay:6.98s">repos</text>
-<text x="78" y="291" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">88</text>
+<text x="78" y="291" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">91</text>
 <text x="123" y="291" textLength="72" fill="#8b949e" class="o" style="animation-delay:6.98s">packages</text>
 <text x="204" y="291" textLength="18" fill="#e3b341" class="o" style="animation-delay:6.98s">35</text>
 <text x="249" y="291" textLength="72" fill="#8b949e" class="o" style="animation-delay:6.98s">installs</text>
