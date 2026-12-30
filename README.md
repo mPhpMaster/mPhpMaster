@@ -72,8 +72,8 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 
 **Models and queries**
 
-- [laravel-model-translation-helpers](https://github.com/mPhpMaster/laravel-model-translation-helpers): Laravel model translation helpers
 - [dto-generator](https://github.com/mPhpMaster/dto-generator): DataTransferObjects file generator
+- [laravel-model-translation-helpers](https://github.com/mPhpMaster/laravel-model-translation-helpers): Laravel model translation helpers
 - [laravel-builder-filter](https://github.com/mPhpMaster/laravel-builder-filter): Easily build Eloquent queries from API requests
 - [laravel-cities](https://github.com/mPhpMaster/laravel-cities): Laravel cities, countries and states
 - [laravel-meta](https://github.com/mPhpMaster/laravel-meta): Fluent meta data for Eloquent models via a Metable trait for Laravel
@@ -91,8 +91,8 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 - [laravel-nova-helpers](https://github.com/mPhpMaster/laravel-nova-helpers): Laravel Nova Helpers · 101 installs
 - [laravel-nova-injector](https://github.com/mPhpMaster/laravel-nova-injector): Laravel nova card to inject view or text into nova resource
 - [laravel-nova-next-input-focus](https://github.com/mPhpMaster/laravel-nova-next-input-focus): Laravel Nova Next Input Auto Focus
-- [nova-info-card](https://github.com/mPhpMaster/nova-info-card): Laravel Nova Resource Information Card
 - [laravel-nova-sanadwa-whatsapp](https://github.com/mPhpMaster/laravel-nova-sanadwa-whatsapp): WhatsApp for Laravel & Nova via SanadWA: notification channel with template fallback, signed webhooks, message log, conversations, contacts and a diagnostics page · 153 installs
+- [nova-info-card](https://github.com/mPhpMaster/nova-info-card): Laravel Nova Resource Information Card
 
 **Helpers**
 
@@ -110,11 +110,11 @@ Published so far: <!--stat:packages-->35<!--/stat--> Composer packages on [Packa
 **More packages**
 
 - [laravel-zatca](https://github.com/mPhpMaster/laravel-zatca): Laravel helper to generate the QRcode for ZATCA E-Invoicing system · 2.6k installs
-- [laravel-blade-widgets-directive](https://github.com/mPhpMaster/laravel-blade-widgets-directive): laravel blade widgets directive
 - [laravel-form-submit-shortcut](https://github.com/mPhpMaster/laravel-form-submit-shortcut): Laravel form submit shortcut package
 - [laravel-scroll-to-top](https://github.com/mPhpMaster/laravel-scroll-to-top): Laravel Scroll page to top package · 207 installs
 - [tdes](https://github.com/mPhpMaster/tdes): Php TDES Cipher using openssl
 - [laravel-ai-panel-studio-releases](https://github.com/mPhpMaster/laravel-ai-panel-studio-releases): Installers and auto-update feed for AI Panel Studio desktop
+- [laravel-blade-widgets-directive](https://github.com/mPhpMaster/laravel-blade-widgets-directive): laravel blade widgets directive
 - [laravel-sanadwa-whatsapp-sdk](https://github.com/mPhpMaster/laravel-sanadwa-whatsapp-sdk): PHP 8.1+ SDK with optional Laravel integration for the SANAD WhatsApp Public API
 - [style-attribute](https://github.com/mPhpMaster/style-attribute): Laravel HTML style attribute builder
 <!-- laravel:end -->
